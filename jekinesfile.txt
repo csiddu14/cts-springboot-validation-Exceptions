@@ -2,8 +2,8 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_USERNAME = "sharath198"
-        DOCKER_PASSWORD = "#########"
+        DOCKER_USERNAME = "csiddu14"
+        DOCKER_PASSWORD = "docker@siddu123"
         IMAGE_NAME = "springboot1-mysql-app"
         TAG = "latest"
     }
@@ -13,7 +13,7 @@ pipeline {
         stage('Checkout from GitHub') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/9182029380/cts-springboot-validation-Exceptions'
+                    url: 'https://github.com/csiddu14/cts-springboot-validation-Exceptions'
             }
         }
 
